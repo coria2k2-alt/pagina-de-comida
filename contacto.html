@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Contacto</title>
+</head>
+<body>
+    <header class="header-contact">
+        <div class="menu container">
+            <a href="./index.html" class="logo">Logo</a>
+            <input type="checkbox" id="menu">
+            <label for="menu">
+                <img src="./img/menu.png" alt="Menú" class="menu-icono">
+            </label>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="./index.html">Inicio</a></li>
+                    <li><a href="./index.html">Servicios</a></li>
+                    <li><a href="./index.html">Productos</a></li>
+                    <li><a href="./contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <div>
+                <ul>
+                    <li class="submenu">
+                        <img src="./img/car.svg" id="img-carrito" alt="carrito">
+                        <div id="carrito">
+                            <table id="lista-carrito">
+                                <thead>
+                                    <tr>
+                                        <th>Imagen</th>
+                                        <th>Nombre</th>
+                                        <th>Precio</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                            <a href="#" id="vaciar-carrito" class="btn-3">Vaciar carrito</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+
+        <section class="section-contacto">
+
+            <h1 class="titulo-contacto">Contacto</h1>
+            <form action="" class="form">
+
+                <div class="campo-form">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" class="email">
+                </div>
+
+                <div class="campo-form">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea name="mensaje" id="mensaje"></textarea>
+                </div>
+
+                <div class="campo-form">
+                    <button type="submit" class="button">ENVIAR</button>
+                </div>
+                
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="footer-contacto">
+        <p>Esta pagina la diseño franco coria</p>
+        <nav>
+            <ul>
+                <li>Instagram</li>
+                <li>Tiktok</li>
+                <li>X</li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+</html>
